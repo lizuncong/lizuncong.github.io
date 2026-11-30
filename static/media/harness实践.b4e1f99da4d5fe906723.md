@@ -16,3 +16,4 @@
 8. [滴滴开源 HelixHarness：让团队AI Coding稳定交付](https://mp.weixin.qq.com/s/N2AXnzXKYtaNy3rO9dFnKw)
 9. [The Home Repo Pattern: 跨仓模式](https://www.aihero.dev/the-home-repo-pattern)
 10. [【Harness Engineering 09】从 Spec Coding 到企业级 Harness：研发范式的下一次升级](https://mp.weixin.qq.com/s/uuHAH33QbIHVbLr_R9L07Q)
+11. [https://academy.claude.com/zh-CN/courses/ai-native-sdlc-playbook/introduction](https://academy.claude.com/zh-CN/courses/ai-native-sdlc-playbook/introduction)
